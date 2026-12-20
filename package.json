@@ -11,7 +11,7 @@
   "author": "diorbert.pereira",
   "repository": "github:Peritoz/quantitative-analysis",
   "engines": {
-    "node": ">= 12"
+    "node": ">= 24"
   },
   "scripts": {
     "test": "jest",
